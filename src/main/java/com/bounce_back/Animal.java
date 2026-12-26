@@ -12,3 +12,4 @@ public interface Animal {
         System.out.println("I can hear the voice of an Animal!!!");
     }
 }
+
